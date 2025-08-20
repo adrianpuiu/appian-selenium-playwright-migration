@@ -4,7 +4,7 @@ status: backlog
 created: 2025-08-20T12:40:38Z
 progress: 0%
 prd: .claude/prds/migration.md
-github: https://github.com/adrianpuiu/appian-selenium-playwright-migration
+github: https://github.com/adrianpuiu/appian-selenium-playwright-migration/issues/5
 ---
 
 # Epic: Appian Selenium to Playwright Migration
@@ -144,24 +144,23 @@ Strategic modernization of the Appian Selenium API testing framework through mig
 
 ## Tasks Created
 
-- [ ] 001.md - Browser Infrastructure Foundation (parallel: true)
-- [ ] 002.md - Configuration Management Enhancement (parallel: false)
-- [ ] 003.md - TempoButton Component Migration (parallel: false)
-- [ ] 004.md - TempoGrid Component Migration (parallel: false)
-- [ ] 005.md - TempoField Component Migration (parallel: true)
-- [ ] 006.md - Cucumber Integration Migration (parallel: true)
-- [ ] 007.md - FitNesse Integration Migration (parallel: true)
-- [ ] 008.md - JUnit Integration Migration (parallel: true)
-- [ ] 009.md - Parallel Testing Infrastructure (parallel: false)
-- [ ] 010.md - Documentation and Training (parallel: true)
-- [ ] 011.md - Performance Optimization (parallel: true)
-- [ ] 012.md - Production Deployment (parallel: false)
+- [ ] #6 - Browser Infrastructure Foundation (parallel: true)
+- [ ] #7 - Configuration Management Enhancement (parallel: false)
+- [ ] #8 - TempoButton Component Migration (parallel: false)
+- [ ] #9 - TempoGrid Component Migration (parallel: false)
+- [ ] #10 - TempoField Component Migration (parallel: true)
+- [ ] #11 - Cucumber Integration Migration (parallel: true)
+- [ ] #12 - FitNesse Integration Migration (parallel: true)
+- [ ] #13 - JUnit Integration Migration (parallel: true)
+- [ ] #14 - Parallel Testing Infrastructure (parallel: false)
+- [ ] #15 - Documentation and Training (parallel: true)
+- [ ] #16 - Performance Optimization (parallel: true)
+- [ ] #17 - Production Deployment (parallel: false)
 
 Total tasks: 12
 Parallel tasks: 7
 Sequential tasks: 5
 Estimated total effort: 184 hours
-
 ## Dependencies
 
 ### External Service Dependencies
