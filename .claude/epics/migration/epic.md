@@ -4,7 +4,7 @@ status: backlog
 created: 2025-08-20T12:40:38Z
 progress: 0%
 prd: .claude/prds/migration.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/adrianpuiu/appian-selenium-playwright-migration
 ---
 
 # Epic: Appian Selenium to Playwright Migration
